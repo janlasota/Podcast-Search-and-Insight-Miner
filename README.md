@@ -8,3 +8,51 @@ python -m venv .venv
 # macOS/Linux:  source .venv/bin/activate
 pip install -r requirements.txt
 ```
+
+## Data
+
+Two shows - (show | source | episodes | dates | notes):
+
+* [Lex Fridman Podcast](https://lexfridman.com/podcast/) | scraped from lexfridman.com | 124 | 2023-06 to 2026-09 | has real speaker names and host written chapters (ground truth for the chapter eval)
+
+* Real Coffee with Scott Adams | [SPoRC](https://huggingface.co/datasets/blitt/SPoRC) | 54 | 2020-05 to 2020-06 | mostly solo and no chapters. The host is labeled `Scott Adams` and other speakers are `SPEAKER_NN`. SPoRC mostly has `SPEAKER_NN` labels so we use `--host` below to name the top speaker
+
+```bash
+# These commands write to the data/raw/ and data/chunks/ folders
+python data/scrape_lex.py
+python data/pull_sporc.py 6650e083b36c coffee --host "Scott Adams" # needs the Hugging Face setup below
+python data/chunker.py
+```
+
+`pull_sporc.py` needs a Hugging Face login to be able to access the SPoRC metadata. To get set up you'll need to:
+
+1) Accept the terms on the dataset [page](https://huggingface.co/datasets/blitt/SPoRC)
+2) Run `hf auth login` after generating an access token via Settings > Access Tokens (`READ` permission)
+3) Then `hf download blitt/SPoRC --repo-type dataset --include "metadata/*.parquet" --local-dir SPoRC` to get the files
+
+Note: Other podcasts/shows work too! You just need to pass its `podcast_id` from `SPoRC/metadata/podcast_catalog.parquet`
+
+If you want to skip this and start without running anything, you can use the sample data (`data/sample_chunks.jsonl`), which is 20 chunks from the shows listed above (2 Fridman episodes and 2 Adams episodes) with 5 consecutive chunks from each.
+
+Generated data (`data/raw/`, `data/chunks/`, and `SPoRC/`) is gitignored.
+
+## Chunks
+
+`data/chunks/<show>.jsonl` - one chunk per line - (field | description):
+
+* `show` | The name of the show
+* `episode_id` | Unique id of the episode
+* `episode_date` | The date of the episode -> `YYYY-MM-DD`
+* `chunk_id` | Unique id of the chunk: `{episode_id}_{index}`, where index counts up from `00000` in transcript order
+* `start_time`, `end_time` | Approximate seconds into the episode
+* `speaker` | The person who spoke the most words in the chunk
+* `speakers` | Everyone in the chunk in order of first appearance
+* `text` | ~120-160 words
+
+## Chapters
+
+`data/chunks/lex_chapters.jsonl` - Lex's host written chapters (ground truth for the chapter eval), about 19 per episode:
+
+* `episode_id` | Same id as in the chunks
+* `start_time` | Seconds into the episode where the chapter starts
+* `title` | The chapter title
