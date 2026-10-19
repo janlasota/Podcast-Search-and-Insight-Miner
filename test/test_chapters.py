@@ -36,14 +36,14 @@ for episode in episode_chapter_starts:
 #load the data
 data_chunks = load_jsonl("data/chunks/coffee.jsonl")
 
-#get unique episodes + start times of chapters for eval
+#get unique episodes
 unique_coffee_episodes = set()
 
 for chunk in data_chunks:
     episode_id = chunk["episode_id"]
     unique_coffee_episodes.add(episode_id)
 
-#for each episode, generate chapters, and compare against ground truth
+#for each episode, generate chapters
 for episode in unique_coffee_episodes:
     chunks = extract_chunks_by_episode(data_chunks, episode)
     window_size, threshold = 5, 0.75
