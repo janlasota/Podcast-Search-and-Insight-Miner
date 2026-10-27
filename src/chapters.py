@@ -5,7 +5,6 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 def compute_chapter_indices(chunks: list[dict], window_size=5, threshold_factor=0.75)-> list[int]:
     """Detects chapter boundaries in podcast chunks using sliding-window
-
     cosine similarity on TF-IDF vectors.
 
     :param window_size: Number of adjacent chunks to aggregate on each side
