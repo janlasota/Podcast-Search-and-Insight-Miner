@@ -77,7 +77,6 @@ def group_chunks_into_chapters(chunks: list[dict], boundary_indices: list[int]) 
                 "chunk_count": len(chapter_chunks),
                 "start_time": chapter_chunks[0].get("start_time"),
                 "end_time": chapter_chunks[-1].get("end_time"),
-                "full_text": " ".join(c["text"] for c in chapter_chunks if "text" in c),
                 "chunks": chapter_chunks,
             }
         )
