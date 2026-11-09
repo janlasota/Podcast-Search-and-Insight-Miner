@@ -26,7 +26,7 @@ def ndcg_at_k(retrieved_chunk_ids, qrels, k=10):
     return actual_dcg / ideal_dcg
 
 def main():
-    corpus_path = Path("data/chunks/lex_fridman.jsonl")
+    corpus_path = Path("data/chunks/lex.jsonl")
     queries_path = Path("retrieval/queries.json")
     
     if not corpus_path.exists() or not queries_path.exists():

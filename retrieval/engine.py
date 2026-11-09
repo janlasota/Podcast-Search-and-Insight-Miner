@@ -2,7 +2,7 @@
 
 Usage:
     from retrieval.engine import PodcastSearchEngine
-    engine = PodcastSearchEngine("data/chunks/lex_fridman.jsonl")
+    engine = PodcastSearchEngine("data/chunks/lex.jsonl")
     results = engine.search("artificial intelligence safety", model="bm25", top_k=10)
 """
 import json
@@ -101,7 +101,7 @@ class PodcastSearchEngine:
             scores[idx] = log_prob_sum
         return scores
 
-    def search(self, query, model="bm25", top_k=10):
+    def search(self, query, model="bm25", top_k=10, episode_id=None):
         query_tokens = tokenize(query)
         if not query_tokens:
             return []
@@ -112,9 +112,18 @@ class PodcastSearchEngine:
             scores = self.score_query_likelihood_dirichlet(query_tokens)
         else:
             raise ValueError(f"Unknown retrieval model: {model}. Use 'bm25' or 'ql_dir'.")
+
+        candidate_indices = []
+        for idx in range(len(scores)):
+            chunk = self.chunks[idx]
+            if episode_id is not None and chunk["episode_id"] != episode_id:
+                continue
+            if model == "bm25" and scores[idx] <= 0.0:
+                continue
+            candidate_indices.append(idx)
             
         # Rank chunks by score descending
-        ranked_indices = sorted(range(len(scores)), key=lambda i: scores[i], reverse=True)
+        ranked_indices = sorted(candidate_indices, key=lambda i: scores[i], reverse=True)
         
         results = []
         for rank, idx in enumerate(ranked_indices[:top_k]):
