@@ -3,7 +3,6 @@
 Usage:
     python -m retrieval.evaluate_sample
 """
-import json
 from pathlib import Path
 from retrieval.engine import PodcastSearchEngine
 from retrieval.evaluate import ndcg_at_k
