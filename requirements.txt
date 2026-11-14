@@ -2,3 +2,4 @@ huggingface_hub
 pandas
 pyarrow
 beautifulsoup4
+scikit-learn
