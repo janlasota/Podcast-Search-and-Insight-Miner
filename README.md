@@ -53,6 +53,7 @@ Generated data (`data/raw/`, `data/chunks/`, and `SPoRC/`) is gitignored.
 * `start_time`, `end_time` | Approximate seconds into the episode
 * `speaker` | The person who spoke the most words in the chunk
 * `speakers` | Everyone in the chunk in order of first appearance
+* `speaker_words` | How many of the chunk's words each speaker said
 * `text` | ~120-160 words
 
 ## Chapters
@@ -62,3 +63,12 @@ Generated data (`data/raw/`, `data/chunks/`, and `SPoRC/`) is gitignored.
 * `episode_id` | Same id as in the chunks
 * `start_time` | Seconds into the episode where the chapter starts
 * `title` | The chapter title
+
+## Mining
+
+`mining/` finds topics, tracks them over time and compares what the host and guests talk about. See `mining/README.md`.
+
+```bash
+cd mining
+python app.py # http://127.0.0.1:9090
+```
