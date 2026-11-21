@@ -21,8 +21,6 @@ Four shows - (show | source | episodes | dates | notes):
 
 * The Sports Bash with Mike Gill & Hunter Brody | [SPoRC](https://huggingface.co/datasets/blitt/SPoRC) | 108 | 2020-05 to 2020-06 | sports radio panel with no chapters. The host is labeled `Mike Gill` and most other speakers are `SPEAKER_NN`
 
-Note: all of SPoRC is from 2020-05 to 2020-06, so only Lex covers a long stretch of time
-
 ```bash
 # These commands write to the data/raw/ and data/chunks/ folders
 python data/scrape_lex.py
