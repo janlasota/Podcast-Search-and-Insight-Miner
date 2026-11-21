@@ -11,16 +11,24 @@ pip install -r requirements.txt
 
 ## Data
 
-Two shows - (show | source | episodes | dates | notes):
+Four shows - (show | source | episodes | dates | notes):
 
 * [Lex Fridman Podcast](https://lexfridman.com/podcast/) | scraped from lexfridman.com | 124 | 2023-06 to 2026-09 | has real speaker names and host written chapters (ground truth for the chapter eval)
 
 * Real Coffee with Scott Adams | [SPoRC](https://huggingface.co/datasets/blitt/SPoRC) | 54 | 2020-05 to 2020-06 | mostly solo and no chapters. The host is labeled `Scott Adams` and other speakers are `SPEAKER_NN`. SPoRC mostly has `SPEAKER_NN` labels so we use `--host` below to name the top speaker
 
+* Business Addicts | [SPoRC](https://huggingface.co/datasets/blitt/SPoRC) | 55 | 2020-06 | interview show with guests and no chapters. The host is labeled `Lauren Bartley`. The co-host shows up under two spellings (`Fiona Renning` and `Fiona Reading`) and the guests are `SPEAKER_NN`
+
+* The Sports Bash with Mike Gill & Hunter Brody | [SPoRC](https://huggingface.co/datasets/blitt/SPoRC) | 108 | 2020-05 to 2020-06 | sports radio panel with no chapters. The host is labeled `Mike Gill` and most other speakers are `SPEAKER_NN`
+
+Note: all of SPoRC is from 2020-05 to 2020-06, so only Lex covers a long stretch of time
+
 ```bash
 # These commands write to the data/raw/ and data/chunks/ folders
 python data/scrape_lex.py
 python data/pull_sporc.py 6650e083b36c coffee --host "Scott Adams" # needs the Hugging Face setup below
+python data/pull_sporc.py 6add7f7373e2 business --host "Lauren Bartley"
+python data/pull_sporc.py 5162e933efdb sports --host "Mike Gill"
 python data/chunker.py
 ```
 
@@ -32,7 +40,7 @@ python data/chunker.py
 
 Note: Other podcasts/shows work too! You just need to pass its `podcast_id` from `SPoRC/metadata/podcast_catalog.parquet`
 
-If you want to skip this and start without running anything, you can use the sample data (`data/sample_chunks.jsonl`), which is 20 chunks from the shows listed above (2 Fridman episodes and 2 Adams episodes) with 5 consecutive chunks from each.
+If you want to skip this and start without running anything, you can use the sample data (`data/sample_chunks.jsonl`), which is 20 chunks from the first two shows listed above (2 Fridman episodes and 2 Adams episodes) with 5 consecutive chunks from each.
 
 Generated data (`data/raw/`, `data/chunks/`, and `SPoRC/`) is gitignored.
 
