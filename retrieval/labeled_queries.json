@@ -1,0 +1,85 @@
+[
+  {
+    "query": "how did the dinosaurs go extinct?",
+    "relevant_judgments": {
+      "lisa-randall_00014": 1,
+      "dave-hone_00224": 3,
+      "dave-hone_00269": 0,
+      "dave-hone_00282": 0,
+      "dave-hone_00270": 0,
+      "graham-hancock_00044": 1,
+      "dave-hone_00233": 1,
+      "dave-hone_00238": 2,
+      "dave-hone_00271": 1,
+      "adam-frank_00098": 0,
+      "annie-jacobsen_00107": 2,
+      "dave-hone_00236": 1
+    }
+  },
+  {
+    "query": "Which living animals are the closest evolutionary relatives of dinosaurs?",
+    "relevant_judgments": {
+      "paul-rosolie-3_00191": 0,
+      "annie-jacobsen_00107": 0,
+      "dave-hone_00245": 0,
+      "dave-hone_00270": 3,
+      "dave-hone_00027": 0,
+      "dave-hone_00187": 0,
+      "dave-hone_00184": 1,
+      "elon-musk-and-neuralink-team_00250": 0,
+      "dave-hone_00271": 2,
+      "dave-hone_00147": 0,
+      "adam-frank_00020": 0,
+      "dave-hone_00244": 0
+    }
+  },
+  {
+    "query": "what threats does artificial intelligence (AI) pose for humanity?",
+    "relevant_judgments": {
+      "sara-walker-3_00169": 0,
+      "yuval-noah-harari_00139": 2,
+      "yuval-noah-harari_00006": 0,
+      "roman-yampolskiy_00012": 1,
+      "elon-musk-and-neuralink-team_00034": 1,
+      "narendra-modi_00146": 1,
+      "robert-f-kennedy-jr_00074": 2,
+      "george-hotz-3_00030": 0,
+      "elon-musk-and-neuralink-team_00098": 0,
+      "robert-f-kennedy-jr_00072": 2,
+      "robert-f-kennedy-jr_00075": 3
+    }
+  },
+  {
+    "query": "How safe of an investment is bitcoin?",
+    "relevant_judgments": {
+      "pavel-durov_00222": 3,
+      "michael-saylor_00227": 2,
+      "michael-saylor_00203": 2,
+      "michael-saylor_00234": 1,
+      "michael-saylor_00134": 1,
+      "michael-saylor_00217": 1,
+      "pavel-durov_00220": 1,
+      "michael-saylor_00185": 1,
+      "michael-saylor_00167": 1,
+      "roman-yampolskiy_00093": 1,
+      "elon-musk-and-neuralink-team_00318": 0
+    }
+  },
+  {
+    "query": "What caused the downfall of the roman empire?",
+    "relevant_judgments": {
+      "norman-ohler_00164": 0,
+      "gregory-aldrete_00246": 2,
+      "gregory-aldrete_00247": 1,
+      "anthony-kaldellis_00002": 0,
+      "lars-brownworth_00125": 0,
+      "anthony-kaldellis_00004": 0,
+      "anthony-kaldellis_00039": 0,
+      "gregory-aldrete_00259": 3,
+      "lars-brownworth_00126": 1,
+      "gregory-aldrete_00024": 1,
+      "anthony-kaldellis_00007": 0,
+      "anthony-kaldellis_00246": 1
+    }
+  }
+]

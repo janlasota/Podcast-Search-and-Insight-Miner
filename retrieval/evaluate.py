@@ -27,7 +27,7 @@ def ndcg_at_k(retrieved_chunk_ids, qrels, k=10):
 
 def main():
     corpus_path = Path("data/chunks/lex.jsonl")
-    queries_path = Path("retrieval/queries.json")
+    queries_path = Path("retrieval/labeled_queries.json")
     
     if not corpus_path.exists() or not queries_path.exists():
         print("Dataset or queries file missing. Please ensure sample chunks or full data are available.")
