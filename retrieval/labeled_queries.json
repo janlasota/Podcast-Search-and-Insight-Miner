@@ -256,6 +256,178 @@
       "gary-gallagher_00284": 0,
       "iran-war-debate_00219": 0,
       "gary-gallagher_00002": 2
+    "query": "how do false memories form?",
+    "relevant_judgments": {
+      "charan-ranganath_00098": 0,
+      "julia-shaw_00145": 1,
+      "julia-shaw_00140": 3,
+      "julia-shaw_00128": 1,
+      "julia-shaw_00141": 2,
+      "charan-ranganath_00133": 3,
+      "julia-shaw_00136": 2,
+      "charan-ranganath_00156": 0,
+      "julia-shaw_00146": 1,
+      "rick-spence_00042": 1,
+      "julia-shaw_00000": 0
+    }
+  },
+  {
+    "query": "why did Russia invade Ukraine?",
+    "relevant_judgments": {
+      "dave-smith_00186": 2,
+      "iran-war-debate_00293": 0,
+      "volodymyr-zelenskyy_00092": 1,
+      "serhii-plokhy_00013": 1,
+      "serhii-plokhy_00119": 1,
+      "ben-shapiro-destiny-debate_00122": 1,
+      "yuval-noah-harari_00123": 1,
+      "douglas-murray-2_00028": 2,
+      "tucker-carlson_00083": 0,
+      "john-mearsheimer_00043": 3,
+      "serhii-plokhy_00103": 1,
+      "volodymyr-zelenskyy_00108": 1,
+      "james-holland_00149": 0,
+      "serhii-plokhy_00081": 2
+    }
+  },
+  {
+    "query": "what was Blue Origin's plan for going to the moon?",
+    "relevant_judgments": {
+      "dave-smith_00253": 0,
+      "jeff-bezos_00067": 0,
+      "jeff-bezos_00069": 0,
+      "jeff-bezos_00090": 0,
+      "jeff-bezos_00089": 1,
+      "neri-oxman_00035": 0,
+      "jeff-bezos_00006": 0,
+      "jeff-bezos_00068": 0,
+      "jeff-bezos_00008": 0,
+      "ivanka-trump_00208": 0,
+      "jeff-bezos_00020": 2
+    }
+  },
+  {
+    "query": "how can one person build a profitable software business?",
+    "relevant_judgments": {
+      "bill-ackman_00035": 0,
+      "bill-ackman_00005": 0,
+      "aravind-srinivas_00030": 0,
+      "bill-ackman_00007": 0,
+      "dhh-2_00026": 0,
+      "bill-ackman_00045": 0,
+      "dhh-david-heinemeier-hansson_00198": 1,
+      "pavel-durov_00205": 0,
+      "bill-ackman_00038": 0,
+      "tim-sweeney_00030": 2,
+      "bill-ackman_00041": 0,
+      "deepseek-dylan-patel-nathan-lambert_00130": 0,
+      "mark-cuban_00037": 1,
+      "tim-sweeney_00275": 0,
+      "deepseek-dylan-patel-nathan-lambert_00125": 0
+    }
+  },
+  {
+    "query": "why do humans need sleep?",
+    "relevant_judgments": {
+      "norman-ohler_00171": 0,
+      "peter-steinberger_00211": 0,
+      "james-sexton_00083": 0,
+      "charan-ranganath_00125": 0,
+      "pavel-durov_00037": 0,
+      "tim-sweeney_00065": 1,
+      "andrew-huberman-4_00143": 1,
+      "andrew-huberman-4_00064": 0,
+      "dhh-2_00385": 1,
+      "andrew-huberman-5_00012": 2,
+      "dana-white_00118": 0,
+      "pieter-levels_00285": 1,
+      "andrew-huberman-5_00053": 1
+    }
+  },
+  {
+    "query": "what is the difference between Israel and Palestine's claims to the land?",
+    "relevant_judgments": {
+      "yuval-noah-harari_00092": 1,
+      "jared-kushner_00228": 0,
+      "omar-suleiman-2_00124": 2,
+      "john-mearsheimer_00110": 2,
+      "israel-palestine-debate_00057": 3,
+      "israel-palestine-debate_00060": 2,
+      "israel-palestine-debate_00142": 1,
+      "jared-kushner_00222": 1,
+      "mohammed-el-kurd_00088": 2,
+      "omar-suleiman-2_00075": 0,
+      "yuval-noah-harari_00079": 0,
+      "ben-shapiro-destiny-debate_00100": 0,
+      "israel-palestine-debate_00314": 2
+    }
+  },
+  {
+    "query": "what is consciousness?",
+    "relevant_judgments": {
+      "yuval-noah-harari_00003": 3,
+      "dario-amodei_00303": 2,
+      "elon-musk-and-neuralink-team_00337": 3,
+      "joscha-bach-3_00160": 2,
+      "elon-musk-and-neuralink-team_00336": 2,
+      "roman-yampolskiy_00137": 1,
+      "sara-walker-3_00163": 1,
+      "ben-shapiro_00158": 1,
+      "graham-hancock_00145": 2,
+      "graham-hancock_00164": 2,
+      "sean-carroll_00032": 1
+    }
+  },
+  {
+    "query": "how do you build discipline?",
+    "relevant_judgments": {
+      "yuval-noah-harari_00019": 0,
+      "james-sexton_00126": 1,
+      "pavel-durov_00026": 3,
+      "tom-brands_00028": 1,
+      "george-hotz-3_00120": 0,
+      "sean-carroll_00041": 1,
+      "don-lincoln_00035": 0,
+      "sean-carroll_00040": 0,
+      "james-sexton_00260": 1,
+      "narendra-modi_00131": 2,
+      "jennifer-burns_00064": 0,
+      "pieter-levels_00176": 1
+    }
+  },
+  {
+    "query": "how do I get better at programming?",
+    "relevant_judgments": {
+      "cursor-team_00182": 1,
+      "theprimeagen_00194": 2,
+      "dhh-2_00311": 0,
+      "sam-altman-2_00113": 0,
+      "dhh-2_00060": 0,
+      "dario-amodei_00044": 0,
+      "theprimeagen_00394": 3,
+      "demis-hassabis-2_00136": 0,
+      "peter-steinberger_00095": 2,
+      "theprimeagen_00296": 0,
+      "dhh-david-heinemeier-hansson_00116": 3
+    }
+  },
+  {
+    "query": "how do you deal with loneliness?",
+    "relevant_judgments": {
+      "theprimeagen_00460": 1,
+      "tal-wilkenfeld_00115": 1,
+      "bassem-youssef_00077": 0,
+      "narendra-modi_00125": 2,
+      "jared-kushner_00095": 0,
+      "george-hotz-3_00047": 1,
+      "tal-wilkenfeld_00040": 2,
+      "neri-oxman_00099": 1,
+      "narendra-modi_00108": 0,
+      "narendra-modi_00127": 3,
+      "theprimeagen_00192": 1,
+      "andrew-huberman-5_00111": 1,
+      "jensen-huang_00099": 0,
+      "neri-oxman_00100": 2
     }
   }
 ]
