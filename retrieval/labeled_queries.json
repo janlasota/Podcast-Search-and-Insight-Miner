@@ -83,6 +83,179 @@
     }
   },
   {
+    "query": "Are we alone in the universe?",
+    "relevant_judgments": {
+      "joscha-bach-3_00013": 0,
+      "janna-levin_00051": 0,
+      "david-kirtley_00014": 0,
+      "annie-jacobsen_00149": 1,
+      "adam-frank_00070": 3,
+      "neri-oxman_00100": 0,
+      "paul-rosolie-2_00290": 0,
+      "paul-rosolie-3_00049": 0,
+      "sara-walker-3_00053": 0,
+      "jordan-peterson-2_00138": 0,
+      "sara-walker-3_00110": 1,
+      "sara-walker-3_00119": 1
+    }
+  },
+  {
+    "query": "What makes a planet habitable for life?",
+    "relevant_judgments": {
+      "adam-frank_00055": 2,
+      "adam-frank_00070": 1,
+      "adam-frank_00054": 2,
+      "aravind-srinivas_00189": 1,
+      "adam-frank_00095": 2,
+      "adam-frank_00024": 1,
+      "adam-frank_00118": 2,
+      "adam-frank_00075": 1,
+      "adam-frank_00119": 2,
+      "adam-frank_00052": 2,
+      "adam-frank_00051": 1
+    }
+  },
+  {
+    "query": "What helps AI models improve at coding and reasoning?",
+    "relevant_judgments": {
+      "deepseek-dylan-patel-nathan-lambert_00089": 2,
+      "deepseek-dylan-patel-nathan-lambert_00240": 2,
+      "deepseek-dylan-patel-nathan-lambert_00413": 1,
+      "marc-andreessen-2_00309": 2,
+      "theprimeagen_00418": 1,
+      "deepseek-dylan-patel-nathan-lambert_00239": 2,
+      "cursor-team_00015": 1,
+      "deepseek-dylan-patel-nathan-lambert_00229": 2,
+      "deepseek-dylan-patel-nathan-lambert_00092": 2,
+      "demis-hassabis-2_00121": 2,
+      "ai-sota-2026_00251": 2,
+      "aravind-srinivas_00093": 2,
+      "deepseek-dylan-patel-nathan-lambert_00002": 1
+    }
+  },
+  {
+    "query": "How did life first start on Earth?",
+    "relevant_judgments": {
+      "lee-cronin-3_00167": 1,
+      "paul-rosolie-2_00153": 0,
+      "nick-lane_00001": 1,
+      "paul-rosolie-2_00166": 1,
+      "janna-levin_00135": 1,
+      "lee-cronin-3_00059": 0,
+      "sean-carroll_00028": 1,
+      "michael-levin-2_00021": 1,
+      "nick-lane_00187": 1,
+      "sara-walker-3_00117": 1,
+      "nick-lane_00023": 1,
+      "adam-frank_00007": 0,
+      "graham-hancock_00130": 1,
+      "elon-musk-4_00047": 1,
+      "sean-carroll-3_00031": 1
+    }
+  },
+  {
+    "query": "How do black holes form?",
+    "relevant_judgments": {
+      "sean-carroll-3_00144": 0,
+      "sean-carroll-3_00059": 0,
+      "sean-carroll-3_00029": 2,
+      "guillaume-verdon_00098": 0,
+      "sean-carroll-3_00057": 0,
+      "guillaume-verdon_00073": 0,
+      "janna-levin_00000": 1,
+      "sean-carroll-3_00145": 0,
+      "janna-levin_00166": 1,
+      "janna-levin_00002": 0,
+      "janna-levin_00006": 1,
+      "janna-levin_00051": 2
+    }
+  },
+  {
+    "query": "Why do humans have to sleep?",
+    "relevant_judgments": {
+      "andrew-huberman-4_00143": 0,
+      "pavel-durov_00017": 0,
+      "jack-weatherford_00274": 0,
+      "charan-ranganath_00092": 2,
+      "andrew-huberman-5_00053": 0,
+      "khabib-nurmagomedov_00156": 0,
+      "pieter-levels_00285": 0,
+      "james-sexton_00083": 0,
+      "andrew-huberman-5_00012": 2,
+      "peter-steinberger_00211": 0,
+      "george-hotz-3_00014": 0,
+      "dana-white_00118": 0,
+      "tim-sweeney_00065": 1
+    }
+  },
+  {
+    "query": "How do nuclear fusion reactors work?",
+    "relevant_judgments": {
+      "david-kirtley_00000": 1,
+      "david-kirtley_00048": 0,
+      "david-kirtley_00031": 0,
+      "david-kirtley_00051": 1,
+      "david-kirtley_00034": 0,
+      "sam-altman-2_00089": 0,
+      "david-kirtley_00030": 0,
+      "iran-war-debate_00163": 0,
+      "david-kirtley_00129": 2,
+      "demis-hassabis-2_00087": 0,
+      "david-kirtley_00040": 0,
+      "sam-altman-2_00090": 0,
+      "david-kirtley_00035": 0
+    }
+  },
+  {
+    "query": "How does the human brain form and store long-term memories?",
+    "relevant_judgments": {
+      "michael-saylor_00151": 0,
+      "julia-shaw_00223": 1,
+      "charan-ranganath_00032": 2,
+      "tim-sweeney_00312": 0,
+      "dave-smith_00235": 0,
+      "adam-frank_00044": 0,
+      "charan-ranganath_00091": 2,
+      "julia-shaw_00136": 1,
+      "neri-oxman_00066": 0,
+      "charan-ranganath_00133": 1,
+      "jennifer-burns_00091": 0,
+      "sundar-pichai_00085": 0
+    }
+  },
+  {
+    "query": "How did Genghis Khan build and rule the Mongol Empire?",
+    "relevant_judgments": {
+      "jack-weatherford_00214": 0,
+      "jack-weatherford_00002": 0,
+      "jack-weatherford_00254": 1,
+      "jack-weatherford_00229": 0,
+      "jack-weatherford_00272": 0,
+      "jack-weatherford_00111": 2,
+      "jack-weatherford_00089": 1,
+      "jack-weatherford_00290": 0,
+      "jack-weatherford_00000": 0,
+      "jack-weatherford_00288": 1,
+      "jack-weatherford_00231": 0,
+      "jack-weatherford_00279": 1
+    }
+  },
+  {
+    "query": "What caused the American Civil War?",
+    "relevant_judgments": {
+      "gary-gallagher_00288": 0,
+      "anthony-kaldellis_00208": 0,
+      "saagar-enjeti-2_00072": 0,
+      "rick-beato_00126": 0,
+      "deepseek-dylan-patel-nathan-lambert_00115": 0,
+      "gary-gallagher_00271": 0,
+      "gary-gallagher_00127": 0,
+      "gary-gallagher_00064": 2,
+      "gary-gallagher_00045": 2,
+      "andrew-scull_00124": 0,
+      "gary-gallagher_00284": 0,
+      "iran-war-debate_00219": 0,
+      "gary-gallagher_00002": 2
     "query": "how do false memories form?",
     "relevant_judgments": {
       "charan-ranganath_00098": 0,
