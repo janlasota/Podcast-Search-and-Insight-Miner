@@ -1,3 +1,6 @@
+from chapters import generate_chapters
+from utils import load_jsonl, extract_chunks_by_episode
+import math
 
 def compute_average_chunk_duration(chunks: list[dict]) -> float:
     """Calculates the average chunk duration in seconds for an episode."""
@@ -65,3 +68,35 @@ def evaluate_chapters_against_ground_truth(generated_chapters: list[dict],ground
         "ground_truth_count": len(ref_starts),
         "matches": matches,
     }
+
+def main():    
+    print("Running complete LEX evaluation...")
+
+    #============================== LEX ===================================
+    #load the data
+    data_chunks = load_jsonl("data/chunks/lex.jsonl")
+    data_chapters = load_jsonl("data/chunks/lex_chapters.jsonl")
+
+    #get unique episodes + start times of chapters for eval
+    episode_chapter_starts: dict[str, list[float]] = {}
+
+    for chapter in data_chapters:
+        episode_id = chapter["episode_id"]
+        start_time = chapter["start_time"]
+        episode_chapter_starts.setdefault(episode_id, []).append(start_time)
+
+    #for each episode, generate chapters, and compare against ground truth
+    for episode in episode_chapter_starts:
+        chunks = extract_chunks_by_episode(data_chunks, episode)
+        window_size, threshold = 5, 0.75
+        chapters = generate_chapters(chunks, window_size, threshold)
+        tolerance_seconds = compute_average_chunk_duration(chunks) * math.ceil(float(window_size)/2.0)
+        eval = evaluate_chapters_against_ground_truth(chapters, episode_chapter_starts[episode], tolerance_seconds)
+    #======================================================================
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (KeyboardInterrupt, EOFError):
+        print()
