@@ -171,24 +171,6 @@
     }
   },
   {
-    "query": "Why do humans have to sleep?",
-    "relevant_judgments": {
-      "andrew-huberman-4_00143": 0,
-      "pavel-durov_00017": 0,
-      "jack-weatherford_00274": 0,
-      "charan-ranganath_00092": 2,
-      "andrew-huberman-5_00053": 0,
-      "khabib-nurmagomedov_00156": 0,
-      "pieter-levels_00285": 0,
-      "james-sexton_00083": 0,
-      "andrew-huberman-5_00012": 2,
-      "peter-steinberger_00211": 0,
-      "george-hotz-3_00014": 0,
-      "dana-white_00118": 0,
-      "tim-sweeney_00065": 1
-    }
-  },
-  {
     "query": "How do nuclear fusion reactors work?",
     "relevant_judgments": {
       "david-kirtley_00000": 1,
@@ -256,6 +238,9 @@
       "gary-gallagher_00284": 0,
       "iran-war-debate_00219": 0,
       "gary-gallagher_00002": 2
+    }
+  },
+  {
     "query": "how do false memories form?",
     "relevant_judgments": {
       "charan-ranganath_00098": 0,
@@ -428,6 +413,24 @@
       "andrew-huberman-5_00111": 1,
       "jensen-huang_00099": 0,
       "neri-oxman_00100": 2
+    }
+  },
+  {
+    "query": "How are drones changing modern warfare?",
+    "relevant_judgments": {
+      "jeff-kaplan_00244": 0,
+      "craig-jones-2_00043": 2,
+      "graham-hancock_00004": 0,
+      "craig-jones-2_00041": 1,
+      "oliver-anthony_00136": 0,
+      "craig-jones-2_00045": 2,
+      "craig-jones-2_00046": 2,
+      "elon-musk-4_00016": 2,
+      "jack-weatherford_00144": 0,
+      "jeff-kaplan_00277": 0,
+      "craig-jones-2_00049": 2,
+      "jack-weatherford_00239": 0,
+      "anthony-kaldellis_00177": 0
     }
   }
 ]
