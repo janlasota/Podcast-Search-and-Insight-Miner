@@ -97,7 +97,7 @@ def show_run_if_any(path):
 
 def load(folder: str) -> dict:
     folder_path = Path(folder)
-    topics = json.loads((folder_path / "topics.json").read_text())
+    topics = json.loads((folder_path / "topics.json").read_text(encoding="utf-8"))
     episode_shares = pd.read_csv(folder_path / "prevalence.csv", parse_dates=["episode_date"])
 
     topic_columns = []

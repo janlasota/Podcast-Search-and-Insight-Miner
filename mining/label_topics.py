@@ -72,7 +72,7 @@ def main() -> None:
     args = parser.parse_args()
 
     topics_path = args.out_dir / "topics.json"
-    topics = json.loads(topics_path.read_text())
+    topics = json.loads(topics_path.read_text(encoding="utf-8"))
     try:
         for topic in topics:
             topic["llm_label"] = name_topic_with_llm(topic, args.model) or "Unclear association"

@@ -42,7 +42,7 @@ REPEATED_PHRASE_MIN_EPISODE_SHARE = 0.15
 
 def load_stopwords() -> list[str]:
     stop_words = set()
-    for line in STOPWORDS_FILE.read_text().splitlines():
+    for line in STOPWORDS_FILE.read_text(encoding="utf-8").splitlines():
         stop_words.add(line.strip().lower())
     return sorted(stop_words.union(FILLER_WORDS))
 

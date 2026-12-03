@@ -52,7 +52,7 @@ def split_words_by_speaker(chunks: pd.DataFrame, speaker_column: str = "speaker"
 # read the jsonl, add the columns we need for data mining
 def load_chunks(path: str | Path, host: str | None = None) -> pd.DataFrame:
     rows = []
-    for line in Path(path).read_text().splitlines():
+    for line in Path(path).read_text(encoding="utf-8").splitlines():
         if line.strip():
             rows.append(json.loads(line))
     if not rows:
