@@ -8,6 +8,7 @@ from fastapi import FastAPI
 from fastapi.responses import RedirectResponse
 
 from explorer import PAGE_STYLE as EXPLORER_STYLE, demo as explorer_page
+from search import CSS as SEARCH_STYLE, demo as search_page
 from viewer import CSS as VIEWER_STYLE, demo as viewer_page
 
 PORT = 9090
@@ -20,7 +21,13 @@ def redirect_to_explorer():
     return RedirectResponse("/explorer/")
 
 
+@app.get("/search")
+def redirect_to_search():
+    return RedirectResponse("/search/")
+
+
 app = gr.mount_gradio_app(app, explorer_page, path="/explorer", theme=gr.themes.Soft(), css=EXPLORER_STYLE, show_error=True)
+app = gr.mount_gradio_app(app, search_page, path="/search", theme=gr.themes.Soft(), css=SEARCH_STYLE, show_error=True)
 app = gr.mount_gradio_app(app, viewer_page, path="/", theme=gr.themes.Soft(), css=VIEWER_STYLE, show_error=True)
 
 # ignore all the annoying error close logs

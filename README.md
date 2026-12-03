@@ -64,6 +64,32 @@ Generated data (`data/raw/`, `data/chunks/`, and `SPoRC/`) is gitignored.
 * `start_time` | Seconds into the episode where the chapter starts
 * `title` | The chapter title
 
+## Retrieval
+
+`retrieval/` finds the chunks that best match a question. `engine.py` ranks them with either BM25 (`bm25`) or query likelihood with Dirichlet smoothing (`ql_dir`).
+
+```python
+from retrieval.engine import PodcastSearchEngine
+
+engine = PodcastSearchEngine("data/chunks/lex.jsonl")
+results = engine.search("how do false memories form?", model="bm25", top_k=10)
+# add episode_id="adam-frank" to only search that episode
+```
+
+Each result is a chunk (fields above) plus `score` and `rank`. Words are lowercased and split on letters and numbers, with no stopword removal or stemming. `bm25` only returns chunks that have at least one of the query words. `ql_dir` scores are log probabilities, so they are negative and closer to 0 is better.
+
+### Evaluating
+
+`retrieval/labeled_queries.json` has hand labeled queries. Each one lists chunk ids with a score from 0 to 3 (3 = fully answers it, 2 = partly answers it, 1 = mentions the topic but doesn't answer, 0 = off topic). Chunks that are not listed count as 0.
+
+Run these from the root repo folder:
+
+```bash
+python -m retrieval.evaluate         # mean nDCG@10 of both models over the labeled queries (needs data/chunks/lex.jsonl)
+python -m retrieval.label_queries    # label more queries, see retrieval/label_queries.md
+python -m retrieval.evaluate_sample  # quick check on data/sample_chunks.jsonl with 3 built-in queries
+```
+
 ## Mining
 
 `mining/` finds topics, tracks them over time and compares what the host and guests talk about. See `mining/README.md`.
@@ -72,3 +98,5 @@ Generated data (`data/raw/`, `data/chunks/`, and `SPoRC/`) is gitignored.
 cd mining
 python app.py # http://127.0.0.1:9090
 ```
+
+The same app has a search page at `http://127.0.0.1:9090/search/` that uses the retrieval engine above.

@@ -509,7 +509,8 @@ if available:
     first_run_path = available[0][1]
 
 with gr.Blocks(title="Find out what your favorite podcasts talk about!") as demo:
-    gr.HTML('<div style="text-align:right"><a href="/explorer/" target="_self">+ Add or update a podcast</a></div>')
+    gr.HTML('<div style="text-align:right"><a href="/search/" target="_self">Search the transcripts</a> &nbsp;|&nbsp; '
+            '<a href="/explorer/" target="_self">+ Add or update a podcast</a></div>')
     gr.Markdown("# Find out what your favorite podcast talks about!")
     no_runs_notice = gr.HTML()
     run_pick = gr.Dropdown(choices=available, value=first_run_path, label="Podcast")
