@@ -65,6 +65,8 @@ Generated data (`data/raw/`, `data/chunks/`, and `SPoRC/`) is gitignored.
 
 Use the two scripts below to generate episode chapters and run chapter evaluations from the command line.
 
+**Note:** Start the local model server with `ollama serve` before attempting to generate chapters or run an evaluation.
+
 ## Generate Chapters
 
 Run `src/chapters.py` with the target podcast identifier and episode ID:
