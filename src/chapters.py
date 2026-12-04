@@ -226,7 +226,7 @@ if __name__ == "__main__":
 
     if not podcast_path.is_file():
         print(f"Could not find chunks for {podcast}!")
-
+        sys.exit(1)
     chunks = load_jsonl(str(podcast_path))
     
     try:
