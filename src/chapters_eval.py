@@ -99,7 +99,17 @@ def chapter_eval(requested_episode : str):
     data_chapters = load_jsonl("data/chunks/lex_chapters.jsonl")
 
     episode_chunks = extract_chunks_by_episode(data_chunks, requested_episode)
+
+    if len(episode_chunks) < 1:
+        print(f"No chunks found for {requested_episode}! Aborting!")
+        return
+    
     episode_ground_truth_chapters = extract_chunks_by_episode(data_chapters, requested_episode)
+
+    if len(episode_ground_truth_chapters) < 1:
+        print(f"No ground truth chapter chunks found for {requested_episode}! Aborting!")
+        return
+
 
     #start times of chapters for eval
     episode_chapter_starts = []
