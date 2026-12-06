@@ -42,7 +42,7 @@ CSS = """
 /* Every tab gets the same fixed height and scrolls inside, so the page never grows or shrinks as you switch
    tabs. Pixels, not vh: vh breaks when the page sits in a window that resizes itself to fit its content. */
 .tabitem {height: 720px !important; min-height: 0 !important; overflow-y: auto !important}
-.subjects {max-height: 380px; overflow-y: auto}
+.topics {max-height: 380px; overflow-y: auto}
 """ + CHART_CSS
 
 
@@ -157,7 +157,7 @@ def summary_md(run: dict) -> str:
     episode_shares = run["prev"]
     return (f"**{len(episode_shares)} episodes** · {episode_shares['episode_date'].min():%b %Y} to "
             f"{episode_shares['episode_date'].max():%b %Y} · "
-            f"**{len(run['topics'])} subjects** found automatically")
+            f"**{len(run['topics'])} topics** found automatically")
 
 
 def kind_tag(spread: float) -> str:
@@ -272,7 +272,7 @@ def auto_period(run: dict) -> str:
 
 def chart_html(run: dict, topic_ids: list[int], period: str, names_by_topic: dict | None = None) -> str:
     if not topic_ids:
-        return "<p class='lead'>Pick at least one subject above to see its line.</p>"
+        return "<p class='lead'>Pick at least one topic above to see its line.</p>"
     means, episode_counts = period_means(run, topic_ids, period)
     point_count = len(means)
     if point_count < 2:
@@ -344,7 +344,7 @@ def chart_html(run: dict, topic_ids: list[int], period: str, names_by_topic: dic
         legend = '<div class="legend">' + legend_items + "</div>"
 
     note = (f"Each point is the average of episodes released in that "
-            f"{period.lower()}. The height is the share of all conversation about the subject.")
+            f"{period.lower()}. The height is the share of all conversation about the topic.")
 
     return f'<div class="chart">{"".join(svg)}{legend}<p class="note">{note}</p></div>'
 
@@ -373,7 +373,7 @@ def topic_md(run: dict, topic_id: int) -> str:
 def quotes_md(run: dict, topic_id: int, quote_count: int) -> str:
     examples = run["topics"][topic_id].get("examples", [])[:max(int(quote_count), 1)]
     if not examples:
-        return "_No passages were saved for this subject._"
+        return "_No passages were saved for this topic._"
 
     quote_blocks = []
     for example in examples:
@@ -403,7 +403,7 @@ def topic_view(path: str, topic_choice, quote_count: int = DEFAULT_QUOTES):
     run = load(path)
     topic_id = resolve_topic(run, topic_choice)
     if topic_id is None:
-        return "_Pick a subject from the list above._", "", "", gr.skip()
+        return "_Pick a topic from the list above._", "", "", gr.skip()
     return (topic_md(run, topic_id), chart_html(run, [topic_id], auto_period(run)),
             quotes_md(run, topic_id, quote_count), quote_slider(run, topic_id, quote_count))
 
@@ -446,9 +446,9 @@ def show_run(path: str):
     run = load(path)
     topics = ranked(run)
 
-    subject_choices = []
+    topic_choices = []
     for topic in topics:
-        subject_choices.append((f"{title(topic)} ({pct(100 * topic['overall_share'])})", topic["topic"]))
+        topic_choices.append((f"{title(topic)} ({pct(100 * topic['overall_share'])})", topic["topic"]))
 
     episode_choices = []
     for episode in run["prev"].sort_values("episode_id").itertuples():
@@ -461,8 +461,8 @@ def show_run(path: str):
     period = auto_period(run)
     topic_text, topic_chart, quote_text, quote_control = topic_view(path, first)
     return (summary_md(run), overview_html(run),
-            gr.Dropdown(choices=subject_choices, value=first), topic_text, topic_chart, quote_text, quote_control,
-            gr.CheckboxGroup(choices=subject_choices, value=top_three), chart_html(run, top_three, period),
+            gr.Dropdown(choices=topic_choices, value=first), topic_text, topic_chart, quote_text, quote_control,
+            gr.CheckboxGroup(choices=topic_choices, value=top_three), chart_html(run, top_three, period),
             gr.Dropdown(choices=episode_choices, value=None), episode_html(path, ""),
             gr.Radio(value=period))
 
@@ -476,7 +476,7 @@ def over_time(path: str, topic_ids: list[int], period: str):
     return chart_html(run, chosen_ids, period)
 
 
-def pick_subjects(path: str, which: str, period: str):
+def pick_topics(path: str, which: str, period: str):
     run = load(path)
     ordered = []
     for topic in ranked(run):
@@ -491,16 +491,16 @@ def pick_subjects(path: str, which: str, period: str):
     return gr.CheckboxGroup(value=topic_ids), over_time(path, topic_ids, period)
 
 
-def select_all_subjects(path: str, period: str):
-    return pick_subjects(path, "all", period)
+def select_all_topics(path: str, period: str):
+    return pick_topics(path, "all", period)
 
 
-def clear_subjects(path: str, period: str):
-    return pick_subjects(path, "none", period)
+def clear_topics(path: str, period: str):
+    return pick_topics(path, "none", period)
 
 
-def select_top_three_subjects(path: str, period: str):
-    return pick_subjects(path, "top3", period)
+def select_top_three_topics(path: str, period: str):
+    return pick_topics(path, "top3", period)
 
 
 available = runs()
@@ -518,12 +518,12 @@ with gr.Blocks(title="Find out what your favorite podcasts talk about!") as demo
 
     with gr.Tabs():
         with gr.Tab("Overview", render_children=True):
-            gr.Markdown("The subjects and their share of conversation time throughout the set of podcast episodes.", elem_classes="lead")
+            gr.Markdown("The topics and their share of conversation time throughout the set of podcast episodes.", elem_classes="lead")
             overview = gr.HTML()
-        with gr.Tab("Subjects Over time", render_children=True):
+        with gr.Tab("Topics Over time", render_children=True):
             with gr.Row():
                 with gr.Column(scale=3):
-                    gr.Markdown("**Subjects to compare**")
+                    gr.Markdown("**Topics to compare**")
                     with gr.Row():
                         all_btn = gr.Button("Select all", size="sm")
                         none_btn = gr.Button("Clear", size="sm")
@@ -532,10 +532,10 @@ with gr.Blocks(title="Find out what your favorite podcasts talk about!") as demo
                     period = gr.Radio(["Month", "Quarter", "Year"], value="Quarter", label="Group by",
                                       info="Each point on the chart is the average of all episodes released in this selected timeframe.")
             plot = gr.HTML()
-            shown = gr.CheckboxGroup(label="Subjects", elem_classes="subjects")
-        with gr.Tab("Subject Analysis", render_children=True):
-            topic_pick = gr.Dropdown(label="Subject",
-                                    info="The percentage is how much of the conversation is about the subject, across every episode combined.")
+            shown = gr.CheckboxGroup(label="Topics", elem_classes="topics")
+        with gr.Tab("Topic Analysis", render_children=True):
+            topic_pick = gr.Dropdown(label="Topic",
+                                    info="The percentage is how much of the conversation is about the topic, across every episode combined.")
             topic_text = gr.Markdown()
             topic_chart = gr.HTML()
             gr.Markdown("### From the transcript")
@@ -554,7 +554,7 @@ with gr.Blocks(title="Find out what your favorite podcasts talk about!") as demo
     quote_count.input(show_quotes, [run_pick, topic_pick, quote_count], [quote_text])
     shown.input(over_time, [run_pick, shown, period], [plot])
     period.input(over_time, [run_pick, shown, period], [plot])
-    all_btn.click(select_all_subjects, [run_pick, period], [shown, plot])
-    none_btn.click(clear_subjects, [run_pick, period], [shown, plot])
-    top_btn.click(select_top_three_subjects, [run_pick, period], [shown, plot])
+    all_btn.click(select_all_topics, [run_pick, period], [shown, plot])
+    none_btn.click(clear_topics, [run_pick, period], [shown, plot])
+    top_btn.click(select_top_three_topics, [run_pick, period], [shown, plot])
     episode_pick.input(episode_html, [run_pick, episode_pick], [episode_view])
