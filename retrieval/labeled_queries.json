@@ -432,5 +432,91 @@
       "jack-weatherford_00239": 0,
       "anthony-kaldellis_00177": 0
     }
+  },
+  {
+    "query": "How were the Great Pyramids built?",
+    "relevant_judgments": {
+      "graham-hancock_00174": 3,
+      "graham-hancock_00075": 2,
+      "graham-hancock_00076": 2,
+      "graham-hancock_00077": 2,
+      "ed-barnhart_00027": 1,
+      "ed-barnhart_00031": 1,
+      "ed-barnhart_00194": 1,
+      "lars-brownworth_00123": 1,
+      "tucker-carlson_00226": 1,
+      "tucker-carlson_00179": 0
+    }
+  },
+  {
+    "query": "How do reusable rockets land back on Earth?",
+    "relevant_judgments": {
+      "jeff-bezos_00043": 2,
+      "michael-saylor_00087": 2,
+      "ezra-klein-and-derek-thompson_00177": 1,
+      "jeff-bezos_00044": 1,
+      "jeff-bezos_00064": 1,
+      "jeff-bezos_00084": 1,
+      "volodymyr-zelenskyy_00049": 1,
+      "adam-frank_00139": 0,
+      "cenk-uygur_00315": 0,
+      "demis-hassabis-2_00092": 0,
+      "jack-weatherford_00086": 0,
+      "math-ai-crisis_00062": 0,
+      "terence-tao_00089": 0
+    }
+  },
+  {
+    "query": "How is human evolution changing in the age of technology?",
+    "relevant_judgments": {
+      "sara-walker-3_00177": 3,
+      "nick-lane_00235": 2,
+      "ed-barnhart_00010": 1,
+      "lars-brownworth_00069": 1,
+      "lee-cronin-3_00031": 1,
+      "sara-walker-3_00173": 1,
+      "dave-hone_00254": 0,
+      "dave-hone_00259": 0,
+      "george-hotz-3_00022": 0,
+      "jennifer-burns_00229": 0,
+      "jensen-huang_00085": 0,
+      "math-ai-crisis_00063": 0,
+      "nick-lane_00225": 0
+    }
+  },
+  {
+    "query": "Is computer science still a good degree to pursue in college?",
+    "relevant_judgments": {
+      "sundar-pichai_00112": 3,
+      "ben-shapiro-destiny-debate_00211": 2,
+      "sundar-pichai_00111": 1,
+      "ben-shapiro-destiny-debate_00212": 1,
+      "andrew-callaghan_00018": 1,
+      "donald-trump_00077": 1,
+      "edward-gibson_00002": 1,
+      "jennifer-burns_00143": 1,
+      "michael-saylor_00075": 1,
+      "saagar-enjeti-2_00016": 1,
+      "ben-shapiro_00112": 0,
+      "marc-raibert_00100": 0,
+      "saagar-enjeti-2_00076": 0
+    }
+  },
+  {
+    "query": "How do self-driving cars work?",
+    "relevant_judgments": {
+      "charan-ranganath_00188": 2,
+      "jeff-bezos_00127": 2,
+      "kyle-vogt_00062": 2,
+      "ai-sota-2026_00231": 1,
+      "aravind-srinivas_00122": 1,
+      "george-hotz-3_00180": 1,
+      "kyle-vogt_00036": 1,
+      "kyle-vogt_00050": 1,
+      "kyle-vogt_00052": 1,
+      "sundar-pichai_00097": 1,
+      "terence-tao_00158": 1,
+      "kyle-vogt_00010": 0
+    }
   }
 ]

@@ -3,3 +3,6 @@ __pycache__/
 SPoRC/
 data/raw/
 data/chunks/
+
+mining/outputs/
+.DS_Store
