@@ -3,3 +3,5 @@ pandas
 pyarrow
 beautifulsoup4
 scikit-learn
+gradio
+requests

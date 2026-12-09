@@ -120,6 +120,7 @@ def chunk_episode(episode):
             "end_time": round(max(end_time, start_time), 1),
             "speaker": words_by_speaker.most_common(1)[0][0],
             "speakers": list(dict.fromkeys(sentence.speaker for sentence in sentence_group)),
+            "speaker_words": dict(words_by_speaker),
             "text": " ".join(sentence.text for sentence in sentence_group),
         })
     return chunks
