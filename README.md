@@ -68,7 +68,7 @@ Use the two scripts below to generate episode chapters and run chapter evaluatio
 
 **Note:** Start the local model server with `ollama serve` before attempting to generate chapters or run an evaluation.
 
-## Generate Chapters
+### Generate Chapters
 
 Run `src/chapters.py` with the target podcast identifier and episode ID:
 
@@ -85,7 +85,7 @@ python src/chapters.py lex donald-trump
 * **`<podcast>`**: The name of the podcast that matches the .jsonl file in `data/chunks`.
 * **`<episode_id>`**: The target episode_id to process into chapters.
 
-## Generate a Chapter Evaluation
+### Generate a Chapter Evaluation
 
 To generate a chapter evaluation, run `src/chapters_eval.py` with the episode ID:
 
