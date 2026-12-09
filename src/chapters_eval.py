@@ -1,3 +1,7 @@
+from chapters import generate_chapters
+from utils import load_jsonl, extract_chunks_by_episode
+import math
+import sys
 
 def compute_average_chunk_duration(chunks: list[dict]) -> float:
     """Calculates the average chunk duration in seconds for an episode."""
@@ -65,3 +69,69 @@ def evaluate_chapters_against_ground_truth(generated_chapters: list[dict],ground
         "ground_truth_count": len(ref_starts),
         "matches": matches,
     }
+
+def pretty_print_eval(metrics: dict, episode: str):
+    """Pretty-print evaluation metrics and matched items."""
+    matches = metrics.get("matches", [])
+    lines = [
+        f"\nChapter Evaluation for {episode}",
+        "-" * 40,
+        f"Precision:          {metrics['precision']:.4f}",
+        f"Recall:             {metrics['recall']:.4f}",
+        f"F1 Score:           {metrics['f1']:.4f}",
+        f"True Positives:     {metrics['true_positives']}",
+        f"Predicted Count:    {metrics['predicted_count']}",
+        f"Ground Truth Count: {metrics['ground_truth_count']}",
+        f"Matches ({len(matches)}):",
+    ]
+    if matches:
+        lines.extend(f"  {idx}. {item}" for idx, item in enumerate(matches, start=1))
+    else:
+        lines.append("  (none)")
+    print("\n".join(lines))
+
+def chapter_eval(requested_episode : str):  
+    #============================== LEX ===================================  
+    print(f"Running LEX chapter evaluation on {requested_episode}...\n")
+
+    #load the data
+    data_chunks = load_jsonl("data/chunks/lex.jsonl")
+    data_chapters = load_jsonl("data/chunks/lex_chapters.jsonl")
+
+    episode_chunks = extract_chunks_by_episode(data_chunks, requested_episode)
+
+    if len(episode_chunks) < 1:
+        print(f"No chunks found for {requested_episode}! Aborting!")
+        return
+    
+    episode_ground_truth_chapters = extract_chunks_by_episode(data_chapters, requested_episode)
+
+    if len(episode_ground_truth_chapters) < 1:
+        print(f"No ground truth chapter chunks found for {requested_episode}! Aborting!")
+        return
+
+
+    #start times of chapters for eval
+    episode_chapter_starts = []
+    for chapter in episode_ground_truth_chapters:
+        episode_chapter_starts.append(chapter["start_time"])
+
+    window_size, threshold = 5, 0.75
+    chapters = generate_chapters(episode_chunks, window_size, threshold)
+    tolerance_seconds = compute_average_chunk_duration(episode_chunks) * math.ceil(float(window_size)/2.0)
+    eval = evaluate_chapters_against_ground_truth(chapters, episode_chapter_starts, tolerance_seconds)
+    pretty_print_eval(eval, requested_episode)
+    #======================================================================
+
+
+if __name__ == "__main__":
+    if len(sys.argv) < 2:
+        print(f"Usage: python {sys.argv[0]} <episode_id>")
+        sys.exit(1)
+
+    episode = sys.argv[1]
+    
+    try:
+        chapter_eval(episode)
+    except (KeyboardInterrupt, EOFError):
+        print()

@@ -64,6 +64,45 @@ Generated data (`data/raw/`, `data/chunks/`, and `SPoRC/`) is gitignored.
 * `start_time` | Seconds into the episode where the chapter starts
 * `title` | The chapter title
 
+Use the two scripts below to generate episode chapters and run chapter evaluations from the command line.
+
+**Note:** Start the local model server with `ollama serve` before attempting to generate chapters or run an evaluation.
+
+### Generate Chapters
+
+Run `src/chapters.py` with the target podcast identifier and episode ID:
+
+```bash
+python src/chapters.py <podcast> <episode_id>
+```
+
+Example:
+
+```bash
+python src/chapters.py lex donald-trump
+```
+
+* **`<podcast>`**: The name of the podcast that matches the .jsonl file in `data/chunks`.
+* **`<episode_id>`**: The target episode_id to process into chapters.
+
+### Generate a Chapter Evaluation
+
+To generate a chapter evaluation, run `src/chapters_eval.py` with the episode ID:
+
+> **Note:** Chapter evaluation can only be performed on an episode within the `lex` podcast because that is the only podcast with ground truth available.
+
+```bash
+python src/chapters_eval.py <episode_id>
+```
+
+Example:
+
+```bash
+python src/chapters_eval.py ben-shapiro
+```
+
+* **`<episode_id>`**: The target episode_id to process into chapters and perform an evaluation on.
+
 ## Retrieval
 
 `retrieval/` finds the chunks that best match a question. `engine.py` ranks them with either BM25 (`bm25`) or query likelihood with Dirichlet smoothing (`ql_dir`).
