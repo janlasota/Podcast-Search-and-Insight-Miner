@@ -518,5 +518,370 @@
       "terence-tao_00158": 1,
       "kyle-vogt_00010": 0
     }
+  },
+  {
+    "query": "How does cryptocurrency technology work?",
+    "relevant_judgments": {
+      "michael-saylor_00146": 3,
+      "marc-andreessen-2_00152": 1,
+      "yuval-noah-harari_00027": 2,
+      "michael-saylor_00230": 1,
+      "jennifer-burns_00166": 1,
+      "adam-frank_00134": 0,
+      "jeff-bezos_00137": 0,
+      "peter-steinberger_00041": 1,
+      "michael-saylor_00011": 0,
+      "michael-saylor_00225": 1,
+      "tim-sweeney_00212": 2,
+      "narendra-modi_00147": 0,
+      "tim-sweeney_00213": 2
+    }
+  },
+  {
+    "query": "Why do people develop different personality types?",
+    "relevant_judgments": {
+      "ai-sota-2026_00081": 0,
+      "michael-levin-2_00025": 1,
+      "ezra-klein-and-derek-thompson_00174": 1,
+      "andrew-scull_00138": 2,
+      "dario-amodei_00074": 0,
+      "jordan-peterson-2_00113": 1,
+      "joscha-bach-3_00021": 2,
+      "jeff-kaplan_00328": 0,
+      "daniel-kokotajlo_00250": 2,
+      "demis-hassabis-2_00123": 2,
+      "lee-cronin-3_00088": 2,
+      "rick-spence_00044": 2,
+      "oliver-anthony_00048": 0
+    }
+  },
+  {
+    "query": "How does music influence human emotions?",
+    "relevant_judgments": {
+      "james-sexton_00208": 0,
+      "bill-ackman_00051": 1,
+      "tal-wilkenfeld_00076": 2,
+      "john-mearsheimer_00094": 0,
+      "gregory-aldrete_00173": 3,
+      "paul-rosolie-2_00152": 0,
+      "nick-lane_00131": 0,
+      "deepseek-dylan-patel-nathan-lambert_00029": 0,
+      "andrew-huberman-4_00036": 2,
+      "vejas-liulevicius_00068": 3,
+      "pavel-durov_00021": 0
+    }
+  },
+  {
+    "query": "What makes a company successful over the long term?",
+    "relevant_judgments": {
+      "bill-ackman_00002": 1,
+      "dhh-david-heinemeier-hansson_00317": 1,
+      "andrew-huberman-4_00114": 0,
+      "bill-ackman_00055": 2,
+      "benjamin-netanyahu_00025": 0,
+      "bill-ackman_00070": 2,
+      "bill-ackman_00072": 2,
+      "bill-ackman_00076": 2,
+      "vivek-ramaswamy_00102": 2,
+      "bill-ackman_00071": 3,
+      "bill-ackman_00073": 2
+    }
+  },
+  {
+    "query": "How does quantum computing differ from traditional computing?",
+    "relevant_judgments": {
+      "guillaume-verdon_00085": 1,
+      "guillaume-verdon_00131": 1,
+      "guillaume-verdon_00088": 2,
+      "guillaume-verdon_00076": 1,
+      "guillaume-verdon_00005": 1,
+      "guillaume-verdon_00000": 1,
+      "guillaume-verdon_00004": 1,
+      "guillaume-verdon_00134": 2,
+      "guillaume-verdon_00031": 2,
+      "jensen-huang_00102": 0,
+      "guillaume-verdon_00133": 2
+    }
+  },
+  {
+    "query": "Why do people experience anxiety when making decisions?",
+    "relevant_judgments": {
+      "pieter-levels_00043": 1,
+      "donald-trump_00078": 1,
+      "oliver-anthony_00104": 1,
+      "jensen-huang_00163": 1,
+      "volodymyr-zelenskyy_00149": 0,
+      "julia-shaw_00108": 2,
+      "theprimeagen_00311": 1,
+      "anthony-kaldellis_00106": 0,
+      "pieter-levels_00283": 1,
+      "sundar-pichai_00069": 0,
+      "cursor-team_00018": 0,
+      "sundar-pichai_00063": 1,
+      "tucker-carlson_00032": 0,
+      "theprimeagen_00082": 1,
+      "jensen-huang_00149": 2,
+      "theprimeagen_00084": 1
+    }
+  },
+  {
+    "query": "How does the human immune system fight infections?",
+    "relevant_judgments": {
+      "nick-lane_00147": 0,
+      "paul-rosolie-2_00199": 0,
+      "paul-rosolie-2_00192": 0,
+      "robert-f-kennedy-jr_00125": 0,
+      "greg-lukianoff_00145": 0,
+      "andrew-callaghan_00111": 1,
+      "andrew-scull_00067": 1,
+      "andrew-huberman-4_00081": 0,
+      "elon-musk-and-neuralink-team_00255": 1,
+      "mark-cuban_00092": 0,
+      "paul-rosolie-2_00228": 0,
+      "nick-lane_00148": 1,
+      "nick-lane_00149": 2,
+      "ed-barnhart_00208": 0,
+      "vivek-ramaswamy_00096": 1
+    }
+  },
+  {
+    "query": "What role does creativity play in scientific innovation?",
+    "relevant_judgments": {
+      "charan-ranganath_00181": 0,
+      "charan-ranganath_00180": 0,
+      "ai-sota-2026_00264": 0,
+      "walter-isaacson_00140": 1,
+      "jeffrey-wasserstrom_00082": 0,
+      "neri-oxman_00090": 0,
+      "roman-yampolskiy_00027": 0,
+      "rick-beato_00099": 1,
+      "john-mearsheimer_00198": 0,
+      "bernie-sanders_00057": 0,
+      "cursor-team_00026": 0,
+      "rick-beato_00144": 0,
+      "nick-lane_00172": 0
+    }
+  },
+  {
+    "query": "How do electric vehicles store and use energy?",
+    "relevant_judgments": {
+      "michael-saylor_00151": 1,
+      "kyle-vogt_00020": 0,
+      "walter-isaacson_00101": 1,
+      "walter-isaacson_00100": 1,
+      "don-lincoln_00148": 1,
+      "david-kirtley_00181": 1,
+      "walter-isaacson_00011": 1,
+      "ben-shapiro_00175": 1,
+      "elon-musk-4_00075": 2,
+      "walter-isaacson_00030": 1,
+      "adam-frank_00135": 0,
+      "walter-isaacson_00018": 1,
+      "jared-kushner_00298": 1,
+      "elon-musk-4_00076": 1
+    }
+  },
+  {
+    "query": "Why do civilizations rise and collapse?",
+    "relevant_judgments": {
+      "cenk-uygur_00273": 0,
+      "david-kirtley_00194": 1,
+      "adam-frank_00135": 1,
+      "vivek-ramaswamy_00025": 1,
+      "ed-barnhart_00234": 2,
+      "graham-hancock_00050": 2,
+      "serhii-plokhy_00003": 2,
+      "serhii-plokhy_00004": 2,
+      "janna-levin_00016": 0,
+      "gregory-aldrete_00264": 2,
+      "sundar-pichai_00121": 2,
+      "michael-saylor_00059": 2,
+      "elon-musk-and-neuralink-team_00080": 3,
+      "jeff-bezos_00149": 2
+    }
+  },
+  {
+    "query": "How does language influence the way people think?",
+    "relevant_judgments": {
+      "israel-palestine-debate_00055": 0,
+      "edward-gibson_00095": 2,
+      "volodymyr-zelenskyy_00113": 0,
+      "jimmy-wales_00154": 0,
+      "volodymyr-zelenskyy_00162": 0,
+      "edward-gibson_00137": 2,
+      "yann-lecun-3_00075": 1,
+      "edward-gibson_00030": 2,
+      "iran-war-debate_00306": 0,
+      "sara-walker-3_00139": 1,
+      "douglas-murray-2_00030": 0,
+      "edward-gibson_00169": 2,
+      "andrew-callaghan_00190": 0,
+      "mark-cuban_00133": 0
+    }
+  },
+  {
+    "query": "What makes certain technologies disruptive to industries?",
+    "relevant_judgments": {
+      "cenk-uygur_00019": 0,
+      "cenk-uygur_00146": 0,
+      "joscha-bach-3_00190": 0,
+      "norman-ohler_00241": 0,
+      "cenk-uygur_00022": 0,
+      "ezra-klein-and-derek-thompson_00023": 0,
+      "marc-andreessen-2_00231": 0,
+      "demis-hassabis-2_00134": 0,
+      "larry-lawton_00144": 0,
+      "keyu-jin_00075": 2,
+      "keyu-jin_00065": 1
+    }
+  },
+  {
+    "query": "How do entrepreneurs attract investors to startups?",
+    "relevant_judgments": {
+      "tim-sweeney_00322": 0,
+      "ffmpeg_00298": 0,
+      "pavel-durov_00083": 0,
+      "guillaume-verdon_00020": 0,
+      "marc-andreessen-2_00194": 0,
+      "pieter-levels_00050": 0,
+      "pieter-levels_00002": 0,
+      "pieter-levels_00304": 0,
+      "james-sexton_00273": 0,
+      "bill-ackman_00262": 0,
+      "david-kirtley_00060": 0,
+      "michael-saylor_00184": 0
+    }
+  },
+  {
+    "query": "What causes people to change their opinions?",
+    "relevant_judgments": {
+      "joscha-bach-3_00007": 2,
+      "dario-amodei_00118": 2,
+      "gregory-aldrete_00263": 0,
+      "daniel-kokotajlo_00108": 0,
+      "iran-war-debate_00294": 0,
+      "teddy-atlas_00043": 0,
+      "jeff-bezos_00107": 2,
+      "yuval-noah-harari_00099": 1,
+      "michael-saylor_00039": 2,
+      "bassem-youssef_00045": 0,
+      "gregory-aldrete_00260": 0,
+      "joscha-bach-3_00029": 2,
+      "yann-lecun-3_00125": 0
+    }
+  },
+  {
+    "query": "How does climate change affect global ecosystems?",
+    "relevant_judgments": {
+      "jared-kushner_00288": 0,
+      "gregory-aldrete_00229": 0,
+      "ben-shapiro_00171": 1,
+      "roman-yampolskiy_00108": 1,
+      "joscha-bach-3_00171": 1,
+      "adam-frank_00134": 2,
+      "dave-hone_00225": 2,
+      "vivek-ramaswamy_00029": 1,
+      "ben-shapiro_00176": 1,
+      "ben-shapiro_00170": 1,
+      "ezra-klein-and-derek-thompson_00080": 1,
+      "nick-lane_00203": 0
+    }
+  },
+  {
+    "query": "Why is cybersecurity important in modern society?",
+    "relevant_judgments": {
+      "greg-lukianoff_00126": 0,
+      "benjamin-netanyahu_00029": 0,
+      "jensen-huang_00142": 0,
+      "roman-yampolskiy_00022": 0,
+      "daniel-kokotajlo_00010": 0,
+      "ezra-klein-and-derek-thompson_00204": 0,
+      "graham-hancock_00026": 0,
+      "peter-steinberger_00004": 0,
+      "roman-yampolskiy_00092": 0,
+      "demis-hassabis-2_00149": 0,
+      "roman-yampolskiy_00002": 0,
+      "roman-yampolskiy_00082": 0,
+      "ben-shapiro-destiny-debate_00023": 0,
+      "pavel-durov_00163": 0,
+      "marc-andreessen-2_00045": 0,
+      "gregory-aldrete_00176": 0,
+      "pavel-durov_00252": 0,
+      "benjamin-netanyahu_00028": 0,
+      "daniel-kokotajlo_00031": 0
+    }
+  },
+  {
+    "query": "How do scientists search for extraterrestrial life?",
+    "relevant_judgments": {
+      "michael-levin-2_00253": 1,
+      "michael-levin-2_00267": 0,
+      "joscha-bach-3_00025": 0,
+      "dave-hone_00224": 0,
+      "dave-hone_00092": 0,
+      "aravind-srinivas_00189": 1,
+      "theprimeagen_00052": 0,
+      "sean-carroll-3_00032": 1,
+      "janna-levin_00203": 0,
+      "joscha-bach-3_00022": 0,
+      "adam-frank_00169": 2,
+      "jeffrey-wasserstrom_00072": 0,
+      "adam-frank_00099": 2,
+      "aravind-srinivas_00007": 0,
+      "joscha-bach-3_00119": 0
+    }
+  },
+  {
+    "query": "What makes artificial intelligence hallucinate?",
+    "relevant_judgments": {
+      "cursor-team_00133": 1,
+      "aravind-srinivas_00130": 1,
+      "kyle-vogt_00012": 0,
+      "guillaume-verdon_00044": 0,
+      "cursor-team_00051": 2,
+      "narendra-modi_00143": 0,
+      "ai-sota-2026_00210": 0,
+      "kyle-vogt_00000": 0,
+      "anthony-kaldellis_00277": 0,
+      "sara-walker-3_00169": 0,
+      "sean-carroll-3_00122": 0,
+      "roman-yampolskiy_00028": 0,
+      "george-hotz-3_00106": 2,
+      "sundar-pichai_00045": 1
+    }
+  },
+  {
+    "query": "How does competition affect business innovation?",
+    "relevant_judgments": {
+      "paul-rosolie-2_00307": 1,
+      "marc-raibert_00113": 2,
+      "jensen-huang_00078": 2,
+      "nick-lane_00206": 0,
+      "michael-saylor_00091": 1,
+      "sam-altman-2_00093": 2,
+      "bill-ackman_00045": 0,
+      "keyu-jin_00090": 2,
+      "gregory-aldrete_00229": 0,
+      "elon-musk-and-neuralink-team_00089": 2,
+      "dhh-david-heinemeier-hansson_00193": 1,
+      "mark-cuban_00018": 2
+    }
+  },
+  {
+    "query": "What are the biggest challenges facing modern education?",
+    "relevant_judgments": {
+      "tal-wilkenfeld_00051": 1,
+      "elon-musk-and-neuralink-team_00210": 0,
+      "kyle-vogt_00000": 0,
+      "elon-musk-and-neuralink-team_00205": 0,
+      "jeff-bezos_00046": 0,
+      "dhh-2_00241": 0,
+      "ffmpeg_00265": 0,
+      "ben-shapiro-destiny-debate_00012": 2,
+      "anthony-kaldellis_00020": 1,
+      "narendra-modi_00149": 2,
+      "ben-shapiro-destiny-debate_00021": 1,
+      "marc-andreessen-2_00207": 0
+    }
   }
 ]
